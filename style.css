@@ -23,7 +23,8 @@ p{margin:.7rem 0;max-width:68ch}
 header p:first-of-type{margin-top:1.1rem}
 section{margin-top:3.25rem}
 .meta{color:var(--soft);margin:.15rem 0 .7rem}
-article+article{margin-top:1.75rem}
+article+article{margin-top:2.75rem}
+.code{display:inline-flex;align-items:center;gap:.5rem;margin-top:.6rem;padding:.35rem 0;font-weight:600}
 .lab{margin:1.75rem 0 0;padding-top:1.5rem;border-top:1px solid var(--line);display:grid;grid-template-columns:210px minmax(0,1fr);gap:1.25rem 2.5rem}
 .lab fieldset,.lab figcaption{grid-column:1/-1}
 fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}

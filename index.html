@@ -8,12 +8,19 @@
 <meta property="og:title" content="Mutasem Taha">
 <meta property="og:description" content="Computer Engineering student working on efficient fine-tuning of language models.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://mutasem-taha.github.io/">
+<meta property="og:image" content="https://mutasem-taha.github.io/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mutasem Taha. Computer engineering and machine learning.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,21 +34,22 @@
     <li><a href="Mutasem_Taha_CV.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></g></svg>CV</a></li>
   </ul>
   <nav aria-label="Sections">
-    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
     <a href="#background">Background</a>
   </nav>
 </aside>
 <main id="main">
 <header>
   <h1>Mutasem Taha</h1>
-  <p>I am a third-year Computer Engineering student at Beirut Arab University in Lebanon. My main interest is natural language processing, especially how to adapt large language models with less computation.</p>
-  <p>In 2026 I reproduced <a href="https://arxiv.org/abs/2106.09685">LoRA</a> as my final project in the LebNet Tech Fellows Program. I want to keep building my research experience in machine learning, and I am looking for a research internship for summer 2027.</p>
+  <p>I am a third-year Computer Engineering student at <a href="https://www.bau.edu.lb/">Beirut Arab University</a> in Lebanon. My main interest is natural language processing, especially how to adapt large language models with less computation.</p>
+  <p>In 2026 I reproduced <a href="https://arxiv.org/abs/2106.09685">LoRA</a> as my final project in the <a href="https://community.lebnet.us/page/techfellows">LebNet Tech Fellows</a> Program. I am looking for a machine learning engineering or research internship for summer 2027.</p>
 </header>
 
-<section id="research">
-  <h2>Research</h2>
+<section id="projects">
+  <h2>Projects</h2>
+  <article>
   <h3><a href="https://github.com/mutasem-taha/lora-project">Reproducing LoRA: cross-dataset rank sensitivity</a></h3>
-  <p class="meta">Independent project, LebNet Tech Fellows Program, 2026</p>
+  <p class="meta">Independent project, <a href="https://community.lebnet.us/page/techfellows">LebNet Tech Fellows</a> Program, 2026</p>
   <p>LoRA adapts a pretrained model by training two small matrices and leaving the original weights frozen. The rank sets how large those matrices are. I expected a harder task to need a higher rank, and tested this on RoBERTa-base with 30 controlled runs on one 8 GB laptop GPU.</p>
   <p>The results did not support my hypothesis. Going from rank 1 to rank 16 gained only 0.19 points on SST-2 and 0.25 on AG News, and LoRA stayed 0.7 to 1.3 points below full fine-tuning.</p>
   <figure class="lab">
@@ -70,6 +78,13 @@
     </dl>
     <figcaption>My results on RoBERTa-base, averaged over three seeds. Full fine-tuning is one run per dataset. The drawing is not to scale.</figcaption>
   </figure>
+  <p><a class="code" href="https://github.com/mutasem-taha/lora-project"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>View code on GitHub</a></p>
+  </article>
+  <article>
+  <h3>Open-Weight AI Models Guide and Local GPU Benchmark</h3>
+  <p class="meta">2026</p>
+  <p>I built a Python benchmark to measure the speed and memory use of three open-weight models on an 8 GB laptop GPU, and wrote a 58-page guide to choosing and running open-weight models on local hardware.</p>
+  </article>
 </section>
 
 <section id="background">
@@ -77,18 +92,18 @@
   <div>
     <h3 class="group">Education</h3>
     <ul class="rows">
-      <li><div><b>Beirut Arab University</b><p>Bachelor of Engineering in Computer Engineering, a five-year program. GPA 3.73 out of 4.00.</p></div><span>2024 to 2029 (expected)</span></li>
-      <li><div><b>Machine Learning Zoomcamp</b><p>DataTalks.Club, online. Model training, evaluation and deployment.</p></div><span>In progress</span></li>
+      <li><div><b><a href="https://www.bau.edu.lb/">Beirut Arab University</a></b><p>Bachelor of Engineering in Computer Engineering, a five-year program. GPA 3.73 out of 4.00.</p></div><span>2024 to 2029 (expected)</span></li>
+      <li><div><b>Machine Learning Zoomcamp</b><p><a href="https://datatalks.club/">DataTalks.Club</a>, online. Model training, evaluation and deployment.</p></div><span>In progress</span></li>
     </ul>
     <h3 class="group">Programs</h3>
     <ul class="rows">
-      <li><div><b>Aspire Leaders Program</b><p>Completed all modules, 40 hours of coursework.</p></div><span>2026</span></li>
-      <li><div><b>LebNet Tech Fellows: Quantum Computing</b><p>Completed the fall program, run with LebSci.</p></div><span>2026</span></li>
-      <li><div><b>LebNet Tech Fellows</b><p>Certificate for outstanding engagement and participation.</p></div><span>2026</span></li>
+      <li><div><b><a href="https://www.aspireleaders.org/">Aspire Leaders Program</a></b><p>Completed all modules, 40 hours of coursework.</p></div><span>2026</span></li>
+      <li><div><b><a href="https://community.lebnet.us/page/techfellows">LebNet Tech Fellows</a>: Quantum Computing</b><p>Completed a nine-session course with <a href="https://lebsci.org/">LebSci</a> covering quantum circuits, Grover's and Shor's algorithms, error correction and quantum cryptography.</p></div><span>2026</span></li>
+      <li><div><b><a href="https://community.lebnet.us/page/techfellows">LebNet Tech Fellows</a></b><p>Certificate for outstanding engagement and participation.</p></div><span>2026</span></li>
     </ul>
     <h3 class="group">Teaching</h3>
     <ul class="rows">
-      <li><div><b>Tutor, private tutoring center</b><p>Explained concepts and adapted to each student's level.</p></div><span>3 years</span></li>
+      <li><div><b>Math and Physics Tutor, private tutoring center</b><p>Taught math and physics to a class of about 15 students in grades 8 and 9.</p></div><span>2023 to 2026</span></li>
     </ul>
     <h3 class="group">Tools and languages</h3>
     <p>Python, PyTorch, Hugging Face Transformers and PEFT, C, Git, GitHub Actions and pytest. I speak Arabic and English.</p>
